@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/phanisri101/LeetCode-Solutions/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/phanisri101/LeetCode-Solutions/tree/master/0739-daily-temperatures) |
 | [1991-find-the-middle-index-in-array](https://github.com/phanisri101/LeetCode-Solutions/tree/master/1991-find-the-middle-index-in-array) |
+| [2256-minimum-average-difference](https://github.com/phanisri101/LeetCode-Solutions/tree/master/2256-minimum-average-difference) |
 ## Stack
 |  |
 | ------- |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0525-contiguous-array](https://github.com/phanisri101/LeetCode-Solutions/tree/master/0525-contiguous-array) |
 | [1991-find-the-middle-index-in-array](https://github.com/phanisri101/LeetCode-Solutions/tree/master/1991-find-the-middle-index-in-array) |
+| [2256-minimum-average-difference](https://github.com/phanisri101/LeetCode-Solutions/tree/master/2256-minimum-average-difference) |
 ## Hash Table
 |  |
 | ------- |
